@@ -12,6 +12,15 @@
 
 ㅤ
 
+<details>
+<summary>Vibe Coding</summary>
+<br>
+
+https://github.com/user-attachments/assets/49713a00-f6de-4ac2-9202-e9e977ddfdf5
+</details>
+
+ㅤ
+
 Repository topics:
 - [project](https://github.com/sekedus?tab=repositories&q=topic%3Aproject)
 - [page](https://github.com/sekedus?tab=repositories&q=topic%3Apage)
